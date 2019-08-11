@@ -1,4 +1,5 @@
 [Home](Home)  
 
 ### Getting started
-* [Getting started](gettingstarted) the stock firmware
+* [Install and run](Install and run)
+* [Connect to a MQTT broker](Connect to a MQTT broker)
