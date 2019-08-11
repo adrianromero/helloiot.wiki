@@ -4,4 +4,4 @@ The next step is to design and define your dashboard. In this chapter
 
 In the following video you have an introduction of HelloIoT
 
-&larr; Previous [Install and run](Install and run)
+&larr; Previous [Install-and-run](Install and run)

@@ -14,4 +14,4 @@ The latest version of HelloIoT can be downloaded from:
 
 Once HelloIoT is started for the first time it goes to the connection screen. In the next page it is explained how to connect to a MQTT broker with HelloIoT.
 
-&rarr; Next [Connect to a MQTT broker](Connect to a MQTT broker)
+&rarr; Next [Connect-to-a-MQTT-broker](Connect to a MQTT broker)
