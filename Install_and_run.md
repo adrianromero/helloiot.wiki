@@ -1,5 +1,3 @@
-# Getting Started
-
 Executing HelloIoT in desktop operating systems is straightforward. Download the appropiate package depending your operating system and unzip it in the desired folder. The executable file is located in `image/bin/HelloIoT` inside the folder where you unzipped the package.
 
 
@@ -21,6 +19,4 @@ The next step is to design and define your dashboard. In this chapter
 
 In the following video you have an introduction of HelloIoT
 
-
-# Connection Properties
 
