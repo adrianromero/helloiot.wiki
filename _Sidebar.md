@@ -1,5 +1,5 @@
 [Home](Home)  
 
 ### Getting started
-* [Install-and-run](Install and run)
-* [Connect-to-a-MQTT-broker](Connect to a MQTT broker)
+* [Install and run](Install-and-run)
+* [Connect to a MQTT broker](Connect-to-a-MQTT-broker)
