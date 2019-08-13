@@ -4,19 +4,19 @@ HelloIoT is a graphical application you can use as a [MQTT](https://en.wikipedia
 
 ![Screenshot](images/helloiot-main.png) 
 
-# Releases
+## Releases
 
 Latest published version is 1.1.030. In the [Releases](https://github.com/adrianromero/helloiot/releases) page you can find the release notes of all published versions and precompiled binaries for all supported platforms.
 
-# Getting started
+## Getting started
 
 The suggested way to start with HelloIoT is the [Getting started wiki](https://github.com/adrianromero/helloiot/wiki/Install-and-run) documentation that contains a descriptive guide of the main HelloIoT features. 
 
-# Features
+## Features
 
-# Contributions
+## Contributions
 
-# Acknowledgments
+## Acknowledgments
 
 * Font Awesome 5.7.2 by @davegandy. https://github.com/FortAwesome/Font-Awesome (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License)
 * Weather Icons 2.0.10 by Erik Flowers. https://erikflowers.github.io/weather-icons/ (Fonts: SIL OFL 1.1, Code: MIT License, Documentation: CC BY 3.0)
@@ -31,6 +31,6 @@ The suggested way to start with HelloIoT is the [Getting started wiki](https://g
 * Apache Commons IO 2.5. https://commons.apache.org/proper/commons-io/ (Apache License Version 2.0)
 * MQTT Bridge for IKEA Tradfri Light Gateway by Ben Hardill https://github.com/hardillb/TRADFRI2MQTT (Apache License Version 2.0)
 
-# License
+## License
 
 HelloIoT is licensed under the GNU General Public License, Version 3, 29 June 2007
