@@ -1,4 +1,6 @@
-HelloIoT [![Release](https://jitpack.io/v/adrianromero/helloiot.svg)](https://jitpack.io/#adrianromero/helloiot) is a graphical application you can use as a [MQTT](https://en.wikipedia.org/wiki/MQTT) client to publish and subscribe to topics and create sophisticated dashboards that interacts with Internet of Think devices connected to a MQTT broker. You can run HelloIoT everywhere, HelloIoT is a Java multiplatform application and it can run on Windows, MacOS, Linux or Android.
+HelloIoT is a graphical application you can use as a [MQTT](https://en.wikipedia.org/wiki/MQTT) client to publish and subscribe to topics and create sophisticated dashboards that interacts with Internet of Think devices connected to a MQTT broker. You can run HelloIoT everywhere, HelloIoT is a Java multiplatform application and it can run on Windows, MacOS, Linux or Android.
+
+[![Release](https://jitpack.io/v/adrianromero/helloiot.svg)](https://jitpack.io/#adrianromero/helloiot)
 
 ![Screenshot](images/helloiot-main.png) 
 
